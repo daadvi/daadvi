@@ -1,10 +1,10 @@
 ## Opa! Meu nome é Davi Gabriel
 
-- 🔭 Estou atualmente estudando 😅
-- 🌱 Aprendendo React! 😎
-- 💬 Busco aumentar meus conhecimentos e ser um frotend ...
-- 😄 Pronouns: ele/dele
-- ⚡ Fun fact: roguelikes são meus jogos favoritos
+- 🔭 Cursando Desenvolvimento de sistemas no SENAI maria madalena 
+- 🌱 Aprendendo...
+- 💬 "Aproveite ao máximo os pequenos momentos da vida e no futuro já não terá tempo a ser aproveitado". Saiba alternar entre produtividade e lazer
+- 👦 Pronouns: ele/dele
+- ⚡ Fun fact: Também amo desenvolvimento pessoal
 ---
 
 - ### 🤖 Linguagens e Tecnologias
@@ -32,14 +32,6 @@
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
 />
 <img 
     align="left" 
